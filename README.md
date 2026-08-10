@@ -37,11 +37,11 @@
 ### 📌 Pinned Projects
 
 - 🗣️ [**telegram-siri**](https://github.com/shaxa484/telegram-siri) — Control Telegram with Siri on macOS: send messages & make calls with voice commands
-- ⚙️ [**Project-init**](https://github.com/shaxa484/Project-init) — CLI tool for quickly scaffolding new projects
 - 🔌 [**CodePad**](https://github.com/shaxa484/CodePad) — Small MacroPad designed to help with coding
 - 🤖 [**Personal-claude-code**](https://github.com/shaxa484/Personal-claude-code) — A replica of Claude Code
 - ⬇️ [**Downloader**](https://github.com/shaxa484/Downloader) — Telegram bot for downloading YouTube videos
 - 🏃‍♂️ [**Subway-Runners**](https://github.com/shaxa484/Subway-Runners) - A cardio game paired with computer vision
+- 🏋 [**Push-up-battle**](https://github.com/shaxa484/Push-up-battle) - 1v1 real time push up battle platform
 
 ---
 
